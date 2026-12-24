@@ -186,6 +186,7 @@
         pointer-events: none;
     }
     .anthem:active:not(:disabled) { transform: scale(.94); }
+    .anthem:disabled { color: #fff; }
     .anthem .ay { font-size: 40px; margin: 0 0 8px 8px; filter: drop-shadow(0 2px 4px rgba(0,0,0,.2)); }
     .anthem .ad { font-size: 22px; font-weight: 700; line-height: 1.1; letter-spacing: -.02em; text-align: center; }
     .anthem .eylem { font-size: 13px; font-weight: 600; margin-top: 4px; padding: 3px 12px; border-radius: 999px; background: rgba(255,255,255,.22); letter-spacing: 0; display: inline-flex; align-items: center; gap: 6px; }
@@ -199,6 +200,7 @@
         border-radius: 14px; background: var(--card); font-size: 13px; font-weight: 600; letter-spacing: -.006em;
         transition: transform .2s var(--ease), background-color .2s;
     }
+    .ctl:disabled { color: var(--label); }
     .ctl:active:not(:disabled) { transform: scale(.95); background: var(--card-2); }
     .ctl .dot { width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 16px; }
     .ctl.stop .dot { background: var(--fill); color: var(--label); }

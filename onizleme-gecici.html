@@ -116,7 +116,7 @@
         background: var(--bar); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
         box-shadow: 0 0 0 .5px var(--sep), 0 6px 20px rgba(0,0,0,.08);
     }
-    .float-actions:empty { display: none; }
+    .float-actions:empty, .float-actions:not(:has(button)) { display: none; }
 
     /* Sayfa */
     #app { flex: 1; display: flex; flex-direction: column; }
@@ -286,10 +286,7 @@
 
     <div id="app"></div>
 
-    <div id="yuzenEylemler" class="float-actions">
-        <button type="button" id="paylasDugme" class="paylasBtn"></button>
-        <button type="button" id="temaDugme" aria-label="Koyu moda geç"></button>
-    </div>
+    <div id="yuzenEylemler" class="float-actions"><button type="button" id="paylasDugme" class="paylasBtn"></button><button type="button" id="temaDugme" aria-label="Koyu moda geç"></button></div>
 
     <!-- Mehmet Karadeniz İmzası -->
     <div class="imza"><i class="fas fa-code"></i>Mehmet Karadeniz tarafından yapılmıştır</div>

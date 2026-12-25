@@ -669,7 +669,8 @@
 
             msgDiv.className = `t-${type === "error" ? "error" : (type === "warning" ? "warning" : "success")}`;
             msgDiv.setAttribute('role', type === "error" ? 'alert' : 'status');
-            msgDiv.innerHTML = `<i class="fas ${iconClass}"></i> <span>${msg}</span>`;
+            msgDiv.innerHTML = `<i class="fas ${iconClass}"></i> <span></span>`;
+            msgDiv.querySelector('span').textContent = msg;
             document.body.appendChild(msgDiv);
             setTimeout(() => { if (msgDiv.parentNode) msgDiv.remove(); }, 3500);
         }
@@ -720,7 +721,7 @@
                     <div class="center-screen">
                         <div class="login fade">
                             <div class="app-icon"><img src="${FLAG_URL}" alt="Türk Bayrağı"></div>
-                            <h1>İstiklal Marşı Sistemi <span class="surumEtiket">v1.3</span></h1>
+                            <h1>İstiklal Marşı Sistemi <span class="surumEtiket">v1.3.1</span></h1>
                             <p>Sisteme erişmek için giriş yapın</p>
                             <button onclick="handleGoogleLogin()" class="btn-google">
                                 <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="">
@@ -738,7 +739,7 @@
                 <header class="nav">
                     <div class="nav-in">
                         <img src="${FLAG_URL}" class="nav-flag" alt="Türk Bayrağı">
-                        <h1><span class="nav-ad">İstiklal Marşı Sistemi</span> <span class="surumEtiket">v1.3</span></h1>
+                        <h1><span class="nav-ad">İstiklal Marşı Sistemi</span> <span class="surumEtiket">v1.3.1</span></h1>
                         <div class="nav-actions" id="hdrActions">
                             <button onclick="handleLogout()" class="icon-btn danger" title="Çıkış Yap" aria-label="Çıkış Yap">
                                 <i class="fas fa-arrow-right-from-bracket"></i>
@@ -849,7 +850,7 @@
                             <div class="group">
                                 <div class="row">
                                     <span class="glyph g-red"><i class="fas fa-school"></i></span>
-                                    <div class="row-main"><div class="row-title">${currentProfile.school}</div></div>
+                                    <div class="row-main"><div class="row-title">${esc(currentProfile.school)}</div></div>
                                 </div>
                             </div>
                         </div>
